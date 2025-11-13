@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  zishu-dev:
+    build: .
+    image: zishu-infer:latest
+    container_name: zishu-dev
+    volumes:
+      - .:/workspace
+      - /data:/models
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    deploy:
+       resources:
+         reservations:
+           devices:
+             - driver: nvidia
+               count: 1
+               capabilities: [gpu]

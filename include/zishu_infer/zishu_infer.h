@@ -1,0 +1,8 @@
+//
+// Created by zg on 2025/11/12.
+//
+
+#ifndef ZISHU_INFER_ZISHU_INFER_H
+#define ZISHU_INFER_ZISHU_INFER_H
+
+#endif //ZISHU_INFER_ZISHU_INFER_H

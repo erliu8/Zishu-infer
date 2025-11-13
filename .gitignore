@@ -1,0 +1,207 @@
+# .gitignore
+
+# 构建产物
+build/
+cmake-build-*/
+out/
+bin/
+lib/
+*.o
+*.obj
+*.a
+*.lib
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Cmake 生成文件
+CMakeLists.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+*.cmake
+!CMakeLists.txt
+!cmake/*.cmake
+
+# IDE配置文件
+
+# Clion
+.idea/
+cmake-build-*/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Vistual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcproj.user
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# 系统文件
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+enthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# 编译器和调试器
+# GCC/Clang
+*.dic
+*.dSYM/
+*.su
+*.idb
+*.pab
+
+# Valgrind
+*.memcheck
+vgcore.*
+
+# GDB
+.gdb_history
+
+# 测试和覆盖率
+tests/reports/
+coverage/
+*.gcov
+*.gcda
+*.lcov
+htmlcov/
+.coverage
+*.profdata
+*.profraw
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+logs/
+temp/
+tmp/
+
+# 模型文件
+data/models/
+
+# 数据文件
+data/
+!data/.gitkeep
+!data/README.md
+
+#缓存
+cache/
+*.cache
+
+# 依赖和包管理
+
+# Conan
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+
+# vcpkg
+vcpkg_installed/
+
+# 文档生成
+docs/_build/
+docs/html/
+docs/latex/
+*.pdf
+!docs/*.pdf
+
+# Doxygen
+Doxygen/
+doxygen_warnings.txt
+
+# Sphinx
+docs/_build/
+docs/_static/
+docs/_templates
+
+# 性能分析
+*.prof
+*.perf
+perf.data
+perf.data.old
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+
+# 打包
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+dist/
+release/
+package/
+
+#密钥和配置
+secrets/
+*.key
+*.pem
+*.crt
+*.p12
+.env
+.env.local
+*.secret
+
+# 配置文件 (保留示例)
+config/*.json
+!config/*.example.json
+!config/development.json
+
+#保留
+# 保留所有 README
+!README.md
+!**/README.md
+
+# 保留示例配置
+!*.example
+!*.sample
+
+# 保留 .gitkeep
+!.gitkeep
+!**/.gitkeep
